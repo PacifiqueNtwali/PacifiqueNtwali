@@ -4,7 +4,7 @@
 I am a Computer Engineering graduate with hands-on experience in embedded systems, AI, and cybersecurity. I enjoy solving real-world problems through technology and continuously expanding my technical skill set.
 
 ## Objective
-My goal is to leverage my background in engineering and security to pursue opportunities in cybersecurity and software engineering. I am particularly interested in entry-level roles such as Security Analyst, SOC Tier 1 Analyst, or Software Developer.
+My goal is to leverage my background in engineering and security to pursue opportunities in IT, cybersecurity, and cloud computing.
 
 ## Skills
 
@@ -29,6 +29,13 @@ My goal is to leverage my background in engineering and security to pursue oppor
     <img src="https://img.shields.io/badge/-Wireshark-1679A7?&style=for-the-badge&logo=Wireshark&logoColor=white" />
     <img src="https://img.shields.io/badge/-Splunk-000000?&style=for-the-badge&logo=Splunk&logoColor=white" />
     <img src="https://img.shields.io/badge/-Microsoft_Sentinel-0078D4?&style=for-the-badge&logo=Microsoft&logoColor=white" />
+</div>
+
+### Cloud
+<div>
+    <img src="https://img.shields.io/badge/-AWS-232F3E?&style=for-the-badge&logo=amazon-aws&logoColor=white" />
+    <img src="https://img.shields.io/badge/-Azure-0078D4?&style=for-the-badge&logo=microsoft-azure&logoColor=white" />
+    <img src="https://img.shields.io/badge/-VMware-607078?&style=for-the-badge&logo=vmware&logoColor=white" />
 </div>
 
 ## Certifications
