@@ -68,19 +68,19 @@ My goal is to transition from IT Support into a **Cloud or Cybersecurity role** 
 
 <div>
 
-<a href="https://www.credly.com/badges/7b4e7a58-d0a0-40bc-9432-c2683c961a9a">
+<a href="https://www.credly.com/badges/3401010e-249f-4bf3-a97d-b56a397d9afc">
 <img src="https://img.shields.io/badge/-AWS_Certified_Solutions_Architect_Associate-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
 </a>
 
-<a href="https://www.credly.com/badges/f72ee59a-e62e-4534-82aa-5d91972dc046">
+<a href="https://www.credly.com/badges/73c3425c-8944-43c1-8a03-9e5d28fff14f">
 <img src="https://img.shields.io/badge/-AWS_Certified_Cloud_Practitioner-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
 </a>
 
-<a href="https://www.credly.com/badges/73c3425c-8944-43c1-8a03-9e5d28fff14f">
+<a href="https://www.credly.com/badges/7b4e7a58-d0a0-40bc-9432-c2683c961a9a">
 <img src="https://img.shields.io/badge/-CompTIA_Security%2B-FF0000?style=for-the-badge&logo=comptia&logoColor=white" />
 </a>
 
-<a href="https://www.credly.com/badges/3401010e-249f-4bf3-a97d-b56a397d9afc">
+<a href="https://www.credly.com/badges/f72ee59a-e62e-4534-82aa-5d91972dc046">
 <img src="https://img.shields.io/badge/-CompTIA_Network%2B-007ACC?style=for-the-badge&logo=comptia&logoColor=white" />
 </a>
 
