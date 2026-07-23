@@ -153,7 +153,6 @@ View Project
 
 # Currently Learning
 
-- AWS Solutions Architect Associate
 - Cloud Security Architecture
 - Networking Fundamentals
 - Security Operations and Incident Response
