@@ -2,17 +2,25 @@
 
 **IT Support Associate II at Amazon · B.S. in Computer Engineering, UTSA · [LinkedIn](https://www.linkedin.com/in/pacifiquentwali1/)**
 
-I troubleshoot endpoint and network issues at Amazon and build security labs to prepare for a SOC analyst role. I’m especially interested in how packet captures and Windows logs can help explain what happened on a workstation.
+I troubleshoot endpoint and network issues at Amazon. I’m pursuing a SOC analyst role, and I use security labs to practice investigating alerts, tracing activity across systems and documenting what the evidence supports.
 
-## Featured investigation
+## Featured investigations
+
+### [MySQL extortion and Defender tampering in an Azure honeypot](https://github.com/PacifiqueNtwali/Windows-MySQL-Incident-Response)
+
+**Could I verify the attacker’s claim that they copied the database?** MySQL logged 31 full-table read requests and four commands to drop databases. Azure recorded 4.6 MB of return traffic to the same client IP. The ransom note confirmed extortion, but the flow logs couldn’t show which records, if any, reached the client.
+
+I also used KQL to trace changes to Microsoft Defender settings after a remote Windows login. I verified device isolation, locked the remote MySQL root account and checked row counts after reloading the lab data.
+
+[Incident report](https://github.com/PacifiqueNtwali/Windows-MySQL-Incident-Response/blob/main/Reports/Incident-Report.md) · [22 KQL queries](https://github.com/PacifiqueNtwali/Windows-MySQL-Incident-Response/blob/main/KQL-Queries/README.md) · [Host forensics](https://github.com/PacifiqueNtwali/Windows-MySQL-Incident-Response/blob/main/Reports/Forensic-Analysis.md) · [Screenshots](https://github.com/PacifiqueNtwali/Windows-MySQL-Incident-Response/blob/main/Screenshots/README.md)
 
 ### [Tracing credential theft with Wireshark](https://github.com/PacifiqueNtwali/Wireshark-Credential-Theft-Investigation)
 
-**Did any sensitive data leave the workstation?** In a Unit 42 training capture, the largest transfer was a download. The evidence I needed was in a much smaller outbound email.
+**Did credentials leave the workstation?** In a Unit 42 training capture, the largest transfer was a download. I found eight login records in a much smaller outbound email.
 
-I reconstructed the SMTP conversation and found eight login records in the message body. The mail server returned `250 OK` after receiving the message, about 31 seconds after the first suspicious DNS lookup. That confirmed the server accepted the data. Whether anyone opened the email remains unknown.
+I reconstructed the SMTP conversation and verified that the mail server returned `250 OK` after receiving the message, about 31 seconds after the first suspicious DNS lookup. That confirmed delivery to the server. Whether anyone opened the email remains unknown.
 
-[Read the incident timeline, redacted evidence and response recommendations →](https://github.com/PacifiqueNtwali/Wireshark-Credential-Theft-Investigation#readme)
+[View the timeline and redacted packet evidence →](https://github.com/PacifiqueNtwali/Wireshark-Credential-Theft-Investigation#readme)
 
 ## Security and cloud projects
 
